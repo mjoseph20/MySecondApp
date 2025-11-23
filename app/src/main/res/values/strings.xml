@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MySecondApp</string>
+    <string name="button_text">Show</string>
+    <string name="view_text_msg">Please enter some text</string>
+</resources>
